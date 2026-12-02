@@ -60,7 +60,8 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 
 #### 2. Schematic of CMOS L0gic:
 
-   <img width="1033" height="733" alt="WhatsApp Image 2026-10-27 at 12 21 00 PM" src="https://github.com/user-attachments/assets/f234de9f-d81b-4759-a655-1a95ce3d015b" />
+   <img width="1033" height="733" alt="VLSI EXP 2 IP" src="https://github.com/user-attachments/assets/66dc15c5-6d73-42bb-9ef9-c676d4a50ccc" />
+
 
 
 #### 3. Transient Response Setup:
@@ -72,7 +73,7 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 ## Output
 #### 1.Transient Analysis
 
-<img width="1600" height="841" alt="WhatsApp Image 2026-10-27 at 12 21 10 PM" src="https://github.com/user-attachments/assets/bd160731-a49b-47fe-80b8-a598e09da0bc" />
+<img width="1600" height="841" alt="VLSI EXP 2 OP" src="https://github.com/user-attachments/assets/81cfc807-87ba-4c81-b4f5-0647d974597b" />
 
 
 ## Results:
